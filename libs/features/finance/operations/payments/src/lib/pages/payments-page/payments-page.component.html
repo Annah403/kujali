@@ -1,0 +1,92 @@
+<app-page>
+  <div>
+    <div class="mat-elevation-z8">
+
+      <div class="search-bar">
+        <kujali-finance-toolbar>
+          <kujali-finance-search-header-card header (toogleFilterEvent)='toogleFilter($event)'
+            (searchTableEvent)='applyFilter($event)' [tableData]="dataSource.data">
+            <div add-new>
+              <button mat-flat-button (click)="createPayment()" class="add-new">
+                <i class="bi bi-plus-circle-fill"></i>
+                {{'HEADER-ADD-NEW' | transloco}}
+              </button>
+            </div>
+          </kujali-finance-search-header-card>
+        </kujali-finance-toolbar>
+      </div>
+
+      <!-- <div *ngIf="showFilter" class="filter-section">
+        <kujali-invoices-filter (filterChanged)='fieldsFilter($event)'>
+        </kujali-invoices-filter>
+      </div> -->
+
+      <table mat-table [dataSource]="dataSource" matSort>
+
+        <!-- Image Column -->
+        <ng-container matColumnDef="bankIcon">
+          <th mat-header-cell *matHeaderCellDef> </th>
+          <td mat-cell *matCellDef="let row">
+            <div *ngIf="row.mode == 1"><i class="fa-solid fa-money-check-dollar fa-lg" style="color: green"></i></div>
+            <div *ngIf="row.mode != 1"><i class="fa-solid fa-money-check-dollar fa-lg" style="color: red"></i></div>
+
+          </td>
+        </ng-container>
+
+        <!-- accountHolder Column -->
+        <ng-container matColumnDef="fromAccName">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header> From </th>
+          <td mat-cell *matCellDef="let row"> {{row.fromAccName ? row.fromAccName : '-' }} </td>
+        </ng-container>
+
+        <!-- accountHolder Column -->
+        <ng-container matColumnDef="toAccName">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header> To </th>
+          <td mat-cell *matCellDef="let row"> {{row.toAccName ? row.toAccName : '-' }} </td>
+        </ng-container>
+
+        <!-- Mode Column -->
+        <!-- <ng-container matColumnDef="type">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header> Type </th>
+          <td mat-cell *matCellDef="let row">
+            <span class="badge" [ngClass]="row.mode == 1 ? 'green-bg' : 'red-bg' ">
+              {{row.mode ? row.mode == 1 ? 'Income' : 'Cost' : '-'}}
+            </span>
+          </td>
+        </ng-container> -->
+    
+        <!-- Amount Column -->
+        <ng-container matColumnDef="amount">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header> Amount </th>
+          <td mat-cell *matCellDef="let row"> 
+            <span class="badge" [ngClass]="row.mode == 1 ? 'green-bg' : 'red-bg' ">
+              {{row.amount ? row.amount : '-' }}
+            </span>
+          </td>
+        </ng-container>
+
+        <!-- Source Column -->
+        <ng-container matColumnDef="source">
+          <th mat-header-cell *matHeaderCellDef mat-sort-header> Source </th>
+          <td mat-cell *matCellDef="let row"> {{row.source ? row.source === 2 ? 'Ponto' : 'Cash' : '-'}} </td>
+        </ng-container>
+
+        <!-- Actions Column -->
+        <ng-container matColumnDef="actions">
+          <th mat-header-cell *matHeaderCellDef> Actions </th>
+          <td mat-cell *matCellDef="let row">
+            <button [ngClass]="!row?.allocStatus ? ['unallocated-btn'] : row?.allocStatus == 5 ? ['partial-allocate-btn'] : ['full-allocate-btn']"
+              mat-stroked-button (click)="allocateTransactionEvent(row)">
+              <i class="fas fa-file-invoice"></i> <span style="margin-left: 10px;">Allocate</span>
+            </button>
+          </td>
+        </ng-container>
+
+        <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+        <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+      </table>
+
+      <mat-paginator [pageSizeOptions]="[10, 25, 100]" aria-label="Select page of users"></mat-paginator>
+    </div>
+  </div>
+</app-page>

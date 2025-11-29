@@ -1,0 +1,26 @@
+{
+  "name": "@app/features/auth/login",
+  "projectType": "library",
+  "sourceRoot": "libs/features/auth/login/src",
+  "prefix": "app",
+  "targets": {
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/libs/features/auth/login"],
+      "options": {
+        "jestConfig": "libs/features/auth/login/jest.config.ts",
+        "passWithNoTests": true
+      }
+    },
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "options": {
+        "lintFilePatterns": [
+          "libs/features/auth/login/**/*.ts",
+          "libs/features/auth/login/**/*.html"
+        ]
+      }
+    }
+  },
+  "tags": []
+}

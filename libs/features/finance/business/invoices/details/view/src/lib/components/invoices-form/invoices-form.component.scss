@@ -1,0 +1,65 @@
+.invoices-page {
+  width: 98%;
+  margin: auto;
+}
+
+.invoice-form {
+  background-color: white;
+  padding: 30px 20px;
+  border-radius: 5px;
+}
+
+.label {
+  margin: 0;
+  font-weight: 600;
+  color: var(--kujali-color-text-black);
+}
+
+.logo {
+  border-bottom: solid #C7CDD7 1px;
+  padding-bottom: 30px;
+}
+
+.invoice {
+  font-size: 1.2rem;
+  color: var(--kujali-color-text-black);
+  font-weight: bolder;
+  margin-bottom: 30px;
+}
+
+.icon-button-no-pad {
+  height: 30px;
+}
+
+.icon-button-no-pad mat-icon {
+  margin-bottom: 60%;
+}
+
+.intro-fields {
+  width: 60%;
+}
+
+.from-bill-to {
+  padding: 50px 0px;
+  border-bottom: solid #C7CDD7 1px;
+}
+
+::ng-deep .invoices-page .mat-mdc-form-field {
+  width: 100%!important;
+}
+
+::ng-deep .invoices-page .mat-mdc-text-field-wrapper.mdc-text-field--outlined 
+.mat-mdc-form-field-infix {
+  padding-top: 8px!important;
+  padding-bottom: 0px!important;
+}
+
+::ng-deep .invoices-page .mat-mdc-form-field-infix {
+  min-height: 40px!important;
+  max-height: 40px!important;
+}
+
+::ng-deep .invoices-page .mat-mdc-icon-button.mat-mdc-button-base {
+  height: 40px!important;
+  padding: 7px!important;
+}

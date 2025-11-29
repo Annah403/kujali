@@ -1,0 +1,104 @@
+.main-page {
+  padding-bottom: 50px;
+}
+
+.filter-section {
+  width: 100%;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.4em;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+  color: #fff;
+  background-color: #6c757d;
+
+  &.new {
+    background-color: var(--kujali-color-primary-blue);
+  }
+
+  &.paid {
+    background-color: var(--kujali-color-primary-shade);
+  }
+}
+
+table {
+  width: 100%;
+}
+
+.table-container {
+  margin-top: 50px;
+  position: relative;
+  min-height: 200px;
+  max-height: 70vh;
+  overflow: auto;
+}
+
+td.mat-column-title {
+  font-weight: 600;
+  color: var(--kujali-color-text-black);
+}
+
+td.mat-column-imageurl {
+  padding-top: 5px;
+}
+
+.mdc-data-table__header-cell {
+  color: var(--kujali-color-primary-blue) !important;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.mat-mdc-row {
+  border-bottom: 1px solid var(--kujali-color-primary-black);
+}
+
+.mat-mdc-row:hover .mat-mdc-cell {
+  background-color: #eee;
+  cursor: pointer;
+}
+
+::ng-deep .mat-elevation-z8 {
+  box-shadow: none;
+}
+
+
+.partial-allocate-btn {
+  background-color: orange !important;
+  color: white !important;
+}
+
+.full-allocate-btn {
+  background-color: green !important;
+  color: white !important;
+}
+
+.unallocated-btn {
+  border: solid var(--kujali-color-primary-blue) 1px !important;
+}
+
+// Custom Scrollbar
+/* width */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: var(--kujali-color-primary-background);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: var(--kujali-color-text-inactive-bolder);
+  border-radius: 3px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}

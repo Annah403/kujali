@@ -1,0 +1,21 @@
+<div  fxLayout="row" fxLayoutAlign="space-between center" fxLayoutGap="10px" class="detail-header">
+    <div class="breadcrumbs">
+        <p (click)="mainPageRoute()" class="page-title">{{_page}}</p>
+        <i class="fas fa-chevron-right"></i>
+        <p (click)="back()" class="page-title"> {{_name}} </p>
+        <i class="fas fa-chevron-right"></i>
+        <p class="edit-title"> {{"EDIT" | transloco}} </p>
+    </div>
+
+    <div class="detail-header">
+        <div fxLayout="row" fxLayoutAlign="start" class="breadcrumbs">
+          <div>
+            <button mat-flat-button (click)="back()" class="filter"><i class="bi bi-x"></i> {{ 'CONTACT.ADDNEWCONTACT.CANCEL' | transloco }}</button>
+          </div>
+
+          <div>
+            <ng-content select="[save-button]"></ng-content>
+          </div>
+        </div>
+      </div>
+</div>

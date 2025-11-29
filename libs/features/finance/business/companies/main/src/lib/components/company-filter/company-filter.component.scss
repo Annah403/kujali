@@ -1,0 +1,15 @@
+.companies-filter {
+  padding-top: 30px;
+  width: 100%;
+  height: fit-content;
+}
+
+.clear p {
+  color: var(--kujali-color-primary-blue);
+  margin: 0;
+}
+
+.clear p:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}

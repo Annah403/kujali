@@ -1,0 +1,66 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+
+# compiled output
+/dist
+/tmp
+/out-tsc
+
+# dependencies
+node_modules
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# misc
+/.sass-cache
+/connect.lock
+/coverage
+/libpeerconnection.log
+npm-debug.log
+yarn-error.log
+testem.log
+/typings
+
+# System Files
+.DS_Store
+Thumbs.db
+
+.angular
+package-lock.json
+apps/kujali-functions/src/environments/environment.prod.ts
+apps/kujali-functions/src/environments/environment.ts
+public
+*.rules
+firebase.json
+.firebaserc
+firestore.indexes.json
+firestore-debug.log
+firebase-debug.log
+*.log
+
+package-lock.json
+*.log
+.firebaserc
+firestore-debug.log
+pubsub-debug.log
+ui-debug.log
+apps/kujali/src/assets/security/*
+apps/kujali-functions/src/assets/security/*
+
+project-kujali-secrets.json
+apps/kujali-functions/src/functions/.env.project-kujali-secret
+apps/kujali-functions/src/functions/.env.prod-kujali-secret
+prod-kujali-secrets.json

@@ -1,0 +1,28 @@
+{
+  "name": "@app/model/finance/planning/budget-lines/by-year",
+  "$schema": "../../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/model/finance/planning/budget-lines-by-year/src",
+  "projectType": "library",
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/model/finance/planning/budget-lines-by-year/**/*.ts"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": [
+        "{workspaceRoot}/coverage/libs/model/finance/planning/budget-lines-by-year"
+      ],
+      "options": {
+        "jestConfig": "libs/model/finance/planning/budget-lines-by-year/jest.config.ts",
+        "passWithNoTests": true
+      }
+    }
+  },
+  "tags": []
+}

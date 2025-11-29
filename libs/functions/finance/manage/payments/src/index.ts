@@ -1,0 +1,1 @@
+export * from './lib/handlers/allocate-invoices-to-payment.handler';

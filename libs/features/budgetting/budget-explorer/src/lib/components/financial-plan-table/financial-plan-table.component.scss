@@ -1,0 +1,103 @@
+table {
+  max-width: 100%!important;
+  overflow: hidden!important;
+  margin-bottom: 20px;
+}
+
+th, td {
+  box-sizing: border-box!important;
+  padding: 5px 10px!important;
+}
+
+.open-modal {
+  cursor: pointer;
+}
+
+.amount-cell, .end-cell, .footer-cell-totals {
+  border-left: 1px solid #eee;
+  padding-left: 10px;
+}
+  .amount-cell {
+    width: 85px;
+  }
+
+.header-row {
+  background-color: #eee;
+}
+
+  .header {
+    font-weight: bold;
+    text-transform: capitalize;
+  }
+
+.start-cell, .end-cell {
+  font-weight: 500;
+}
+
+tr.mat-mdc-row {
+  height: 35px;
+}
+  tr.mat-mdc-row.header-row {
+    height: 45px;
+  }
+
+.create-cost-btn {
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 5px;
+}
+
+.footer-row {
+  font-weight: bold;
+}
+
+.cell-intrct {
+  cursor: pointer; 
+}
+  .cell-intrct:hover {
+    background: #efefef;
+  }
+
+// Top headers styling 
+.yellow-top {
+  background: #00838f; 
+}
+
+.red-top {
+  background: var(--kujali-color-primary-red-header);
+}
+
+.green-top {
+  background: var(--kujali-color-primary-green-header); 
+}
+
+// Section identity text styling
+
+.mat-mdc-header-cell {
+  color: #fff;
+}
+
+.occurence-start {
+  border: 1px #888 dashed!important;
+}
+
+.negative {
+  color: #ac0800;
+}
+
+.positive {
+  color: #7cb342;
+}
+
+.zero {
+  color: #0288d1;
+}
+
+.delete-icon {
+  cursor: pointer; 
+}
+
+.transaction-update {
+  font-size: 0.8em;
+  font-style: italic;
+}

@@ -1,0 +1,74 @@
+<h2 mat-dialog-title>Allocate Payment</h2>
+<mat-dialog-content class="mat-content">
+
+  <div class="content" fxLayout="column" fxLayoutAlign="start" fxLayoutGap="40px" fxFlex>
+    <div class="allocate-header" fxLayout="row" fxLayoutAlign="start start" fxLayoutGap="30px" fxFlex>
+      <mat-card class="allocate-header__left full-width" fxFLex=>
+        <div fxLayout="row" fxLayoutAlign="start center" fxLayoutGap="20px" fxFlex>
+          <div class="header-amount" fxLayout="column" fxLayoutAlign="start start" fxLayoutGap="20px" fxFlex>
+            <div class="allocate-header__left__title">Total Payment Amount </div>
+            <div class="allocate-header__left__amount" fxLayout="row" fxLayoutAlign="start center" fxLayoutGap="10px">
+              <i class="fa-solid fa-euro-sign fa-xs" style="color: #0047AB"></i>
+              <span>{{ payment.amount }}</span>
+            </div>
+          </div>
+          <div *ngIf="payment.allocStatus !== 1" class="header-amount" fxLayout="column" fxLayoutAlign="start start" fxLayoutGap="20px" fxFlex>
+            <div class="allocate-header__left__title"> Amount Allocated For</div>
+            <div class="allocate-header__left__amount" fxLayout="row" fxLayoutAlign="start center" fxLayoutGap="10px">
+              <i class="fa-solid fa-euro-sign fa-xs" style="color: #0047AB"></i>
+              <span>{{ alloctedAmount | number }}</span>
+            </div>
+          </div>
+
+          <div *ngIf="payment.allocStatus !== 1" fxLayout="column" fxLayoutAlign="start start" fxLayoutGap="20px" fxFlex>
+            <div class="allocate-header__left__title"> Amount Unallocated </div>
+            <div class="allocate-header__left__amount" fxLayout="row" fxLayoutAlign="start center" fxLayoutGap="10px">
+              <i class="fa-solid fa-euro-sign fa-xs" style="color: #0047AB"></i>
+              <span>
+                {{ getUnallocatedAmount(payment, payment.amount) | number }}
+              </span>
+            </div>
+          </div>
+        </div>
+      </mat-card>
+    </div>
+
+
+    <div class="invoices" fxLayout="column" fxLayoutAlign="start" fxLayoutGap="20px" fxFlex>
+      <div class="invoices-header" fxLayout="row" fxLayoutAlign="space-between center" fxLayoutGap="20px" fxFlex>
+        <div class="invoices-header__title" fxLayout="column" fxLayoutAlign="start" fxFlex>
+          <span>Invoices</span>
+          <span>A list of all your invoices</span>
+        </div>
+
+        <button *ngIf="payment.allocStatus !== 1" mat-raised-button color="primary">
+          <i class="fa-solid fa-plus fa-lg"></i>
+          <span style="margin-left: 10px;">New Invoice</span>
+        </button>
+      </div>
+
+      <div>
+
+        <div *ngIf="invoicesLoaded && payment.allocStatus !== 1; else fullyAllocatedPayment"  class="table-container" fxLayout="column" fxLayoutAlign="start center" fxLayoutGap="20px">
+          <app-invoices-table [invoices]="allInvoices" (selectedInvoice)="invoiceSelected($event)"></app-invoices-table>
+        </div>
+
+        <ng-template #fullyAllocatedPayment>
+          <div *ngIf="invoicesLoaded">
+            <app-allocated-payment [invoices]="allInvoices" [payment]="payment"></app-allocated-payment>
+          </div>
+        </ng-template>
+
+      </div>
+    </div>
+  </div>
+
+</mat-dialog-content>
+<mat-dialog-actions *ngIf="payment.allocStatus !== 1" align="end">
+  <button mat-stroked-button mat-dialog-close>Cancel</button>
+  <button [disabled]="selectedInvoices.length <= 0 || allocating" mat-raised-button color="primary"
+    (click)="allocateTransaction()" fxLayout="row" fxLayoutAlign="center center">
+    <span *ngIf="!allocating">Allocate Payment</span>
+    <mat-spinner *ngIf="allocating" diameter="20" class="spinner"></mat-spinner>
+  </button>
+</mat-dialog-actions>

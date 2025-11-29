@@ -1,0 +1,544 @@
+{
+  "ELS": {
+    "TOGGLES": {
+      "SWITCH-LANG": "Switch language"
+    }
+  },
+  "EDIT": "Edit",
+  "SOCIALMEDIA": {
+    "TWITTER": "Twitter",
+    "FACEBOOK": "Facebook",
+    "LINKEDIN": "LinkedIn",
+    "INSTAGRAM": "Instagram",
+    "YOUTUBE": "YouTube"
+  },
+  "FORMS" : {
+    "FIELDS" : {
+      "TITLE": "Title",
+      "TYPE": "Type",
+      "CATEGORY": "Category",
+      "AMOUNT": "Amount",
+      "DATE": "Date",
+      "VAT": "VAT",
+      "NOTE": "Note",
+      "BUDGET": "Budget",
+      "NAME": "Name",
+      "DESCRIPTION": "Description",
+      "DESC": "Description",
+      "ACCOUNT-HOLDER": "Account Holder",
+      "DEADLINE": "Deadline",
+      "EMAIL": "Email",
+      "PHONE": "Phone",
+      "IBAN": "IBAN",
+      "ASSIGNED-TO": "Assigned To"
+    }
+  },
+  "HEADER-SEARCH": "Search",
+  "HEADER-FILTER": "Filter",
+  "HEADER-ADD-NEW": "Add new",
+  "SIDENAV": {
+    "NAV": {
+      "DASHBOARD": "Dashboard",
+      "BUSINESS": "Business",
+      "OPERATIONS": "Operations",
+      "BUDGETTING": "Budgeting",
+      "SETTINGS": "Settings",
+      "INVOICES": "Invoices",
+      "CONTACTS": "Contacts",
+      "COMPANIES": "Companies",
+      "BANKING":"Accounts",
+      "PAYMENTS": "Payments",
+      "EXPENSES": "Expenses",
+      "BUDGETS": "Budgets",
+      "OPPORTUNITIES": "Opportunities"
+    }
+  },
+  "LOGIN": {
+    "LOGIN": "Login",
+    "OR": "or",
+    "CREATE-ACCOUNT": "Create account",
+    "MESSAGE" : {
+      "WELCOME": "Welcome Back",
+      "LOGIN-TO-CONTINUE": "Enter your credentials to access your account",
+      "WITH-GOOGLE": "Log In with Google",
+      "WITH-MICROSOFT": "Log In with Microsoft",
+      "NO-ACCOUNT": "Don't have an account?",
+      "HAVE-ACCOUNT": "Already have an account?"
+    },
+    "LOGIN-FORM": {
+      "FLD-EMAIL": "Enter email",
+      "FLD-EMAIL-ERR": "Please provide a valid email address",
+      "FLD-PASSWD": "Enter password",
+      "FLD-REMEMBER-ME": "Remember me",
+      "SUBMIT": "Login",
+      "LOGIN": "Login",
+      "ERROR" : "Invalid email or password"
+    },
+    "FORGOT-PASSWD": "Forgot password?",
+    "FORGOT-PASSWORD-MODAL" : {
+      "TITLE": "Forgot password?",
+      "MESSAGE": "Enter your email address and we will send you a link to reset your password.",
+      "FLD-EMAIL": "Enter email",
+      "RESET": "Reset",
+      "ERROR" : "Please check your email and try again"
+    },
+    "CREATE-ACC-FORM": {
+      "FLD-FNAME": "First name",
+      "FLD-LNAME": "Last name",
+      "FLD-NAME-REQ": "Name is required",
+      "FLD-EMAIL": "Email",
+      "FLD-EMAIL-ERR": "Please provide a valid email address",
+      "FLD-PASSWD": "Password",
+      "FLD-CONF-PASSWD": "Confirm password",
+      "FLD-CONF-PASSWD-ERR": "Duplicate password. Mismatch!",
+      "SUBMIT": "Create account",
+      "ACC-CREATE-ERR": "A user with that email already exists",
+      "MESSAGE" : {
+        "WELCOME": "Get Started Now",
+        "CREATE-ACC-CONTINUE": "Create your new credentials for your account",
+        "WITH-GOOGLE": "Sign Up with Google",
+        "WITH-MICROSOFT": "Sign Up with Microsoft"
+      }
+    },
+    "TOS": {
+      "P1": "By registering I agree to",
+      "P2-LINK": "the terms of service",
+      "P3": "and",
+      "P4-LINK": "the privacy policy"
+    },
+    "BTN-WITH-GOOGLE": "With Google",
+    "BTN-WITH-MICROSOFT": "With Microsoft",
+    "HERO": {
+      "TITLE": "Karibu Kujali!",
+      "DESCRIPTION": "Kujali is a next-gen finance system.",
+      "LEARN-MORE": "Learn more on",
+      "LEARN-MORE-LINK": "https://italanta.net" 
+    }
+  },
+  "MODAL": {
+    "CLOSE": "Close"
+  },
+  "MODALS" : {
+    "DELETE-PROP": "Are you sure you want to delete this",
+    "YES": "Yes",
+    "NO": "No",
+    "CREATE-EXPENSE" : {
+      "CREATE-EXPENSE" : "Create New Expense",
+      "BUDGET" : "Budget",
+      "AMOUNT" : "Amount",
+      "DATE" : "Date",
+      "CATEGORY" : "Category",
+      "TYPE" : "Type",
+      "VAT" : "Vat",
+      "NOTE" : "Note",
+      "PLAN": "Cost",
+      "NAME": "Name"
+    },
+    "CREATE-BANK-ACCOUNT" : {
+      "NAME": "Name",
+      "DESCRIPTION": "Description",
+      "ACCOUNT-HOLDER": "Account Holder",
+      "EMAIL": "Email",
+      "PHONE": "Phone",
+      "IBAN": "IBAN",
+      "BIC": "BIC",
+      "CURRENCY": "Currency",
+      "STREET-NAME": "Street Name",
+      "POSTAL-ADDRESS": "Postal Address",
+      "POSTAL-CODE": "Postal Code",
+      "PHYSICAL-ADDRESS": "Physical Address",
+      "COUNTRY": "Country",
+      "CITY": "City",
+      "CREATE-NEW-BANK-ACCOUNT": "Create New Bank Account"
+    }
+  },
+  "PAGE-CONTENT": {
+    "BLOCKS": {
+      "TITLES": {
+        "IMAGE": "Image",
+        "LOCATION": "Location"
+      }
+    }
+  },
+  "PL": {
+    "TABLE": {
+      "TYPE-HEADER": "Type",
+      "CAT-HEADER": {
+        "TITLE": "Category",
+        "TOTAL": "Total"
+      },
+      "EXCEL-EXPORT": "Export to Excel",
+      "LINK-CHILD": "Link Child Budget"
+    }
+  },
+  "PAYMENTS": {
+    "HEADER": {
+      "PAYMENTS": "Payments"
+    }
+  },
+  "BUDGETS": {
+    "HEADERS": {
+      "RESULT": "Result"
+    },
+    "CREATING-BUDGET": "Creating budget",
+    "CURRENT-YEAR": "Current Year: ",
+    "LINK-BUDGETS": {
+      "LINKED-BUDGETS": "Linked Budgets",
+      "NO-BUDGETS": "No child budgets available",
+      "CHOOSE-BUDGET": "Choose Budget to Link to",
+      "LINK-BUDGET": "Link Budget"
+    },
+    "SUBMIT": "Submit Budget",
+    "SELECT-BUDGETS": {
+      "FETCHING-BUDGETS": "Fetching budgets",
+      "NO-ARCHIVED-BUDGETS": "There are no archived budgets",
+      "NO-ACTIVE-BUDGETS": "There are no active budgets",
+      "NO-BUDGETS": "There are no budgets"
+    },
+    "DISPLAY-BUDGETS": {
+      "INHERITS-FROM": "Inherits from: "
+    }
+  },
+  "BUDGETTING": {
+    "LINES" : {
+      "BALANCE": "Balance",
+      "INCOME": "Income",
+      "COST" : "Costs"
+    }
+  },
+  "PL-EXPLORER": {
+    "TRPLANNER": {
+      "ACTION-UPDATE": "Update",
+      "ACTION-CREATE": "Create",
+      "TITLE-INCOME": "Income",
+      "INCOME-TYPE": "Income",
+      "COST-TYPE": "Cost",
+      "TITLE-COST": "Cost"
+    }
+  },
+  "FIN": {
+    "TM": {
+      "JAN": "January",
+      "FEB": "February",
+      "MAR": "March",
+      "APR": "April",
+      "MAY": "May",
+      "JUN": "June",
+      "JUL": "July",
+      "AUG": "August",
+      "SEP": "September",
+      "OCT": "October",
+      "NOV": "November",
+      "DEC": "December"
+    }
+  },
+  "INCOME-TYPES": {
+    "SALES": {
+      "MAIN": "Sales",
+      "GOODS": "Goods",
+      "CONSULTING": "Consulting",
+      "ROYALTIES": "Royalties",
+      "MISC": "Miscellaneous"
+    },
+    "INVS": {
+      "MAIN": "Invoices",
+      "EQUITY": "Equity",
+      "CONSULTING": "Consulting",
+      "MISC": "Miscellaneous"
+    }
+  },
+  "COST-TYPES": {
+    "COS": {
+      "MAIN": "Costs",
+      "SALES": "Sales",
+      "MATERIALS": "Materials",
+      "STAFF": "Staff",
+      "MISC": "Miscellaneous"
+    },
+    "EXP": {
+      "MAIN": "Expenses",
+      "PAYROLL": "Payroll",
+      "OFFICE": "Office",
+      "MATERIALS": "Materials",
+      "RENTS": "Rents",
+      "ADMIN": "Admin",
+      "LEGAL": "Legal",
+      "FINANCE": "Finance",
+      "FLEET": "Fleet",
+      "MISC": "Miscellaneous"
+    },
+    "INVST": {
+      "MAIN": "Investments",
+      "FLEET": "Fleet",
+      "EQUIPMENT": "Equipment",
+      "FINANCE": "Finance",
+      "MISC": "Miscellaneous"
+    }
+  },
+  "FINANCE": {
+    "BUDGET-SHARE": {
+      "MODAL-TITLE": "Share budget",
+      "SAVE": "Save"
+    },
+    "BUDGET-SELECT": {
+      "TITLE": "Budgets",
+      "SUBTITLE": "All your budgets in one place",
+      "ACTIVE-BUDGETS": "Active budgets",
+      "MY-BUDGETS": "My budgets",
+      "ARCHIVED-BUDGETS": "Archived budgets",
+      "CREATE-NEW": "Create New"
+    }
+  },
+  "BUDGET": {
+    "STATUS": {
+      "ACTIVE": "Active",
+      "DESIGN": "Draft",
+      "NO-USE": "No longer in use",
+      "DELETED": "Deleted"
+    },
+    "PREVIOUS-YEAR": "Previous Year",
+    "NEXT-YEAR": "Next Year",
+    "CREATE": {
+      "HDR-CREATE-BUDGET":"Create budget",
+      "HDR-FLD-BUDGET-NAME": "Budget name",
+      "FLD-BUDGET-NAME": "Name",
+      "FLD-START-YR": "Start year",
+      "FLD-DUR": "Duration",
+      "BTN-SUBMIT": "Submit",
+      "HDR-OVERRIDE-LST": "Override List"
+    },
+    "TRANSACTION": {
+      "NO-INCREASE": "No increase",
+      "ONCE": "Once",
+      "MONTHLY": "Monthly",
+      "EVERY-X-TIMES": "Every X Times",
+      "QUARTERLY": "Quaterly",
+      "YEARLY": "Yearly",
+      "INCREASE-VALUE": "Increase value",
+      "INCREASE-RATE": "Increase rate",
+      "INCR-TIME": "Increase time",
+      "TR-OCCURS": "Transaction occurs:",
+      "VALUE-VARIES": "Value varies over time",
+      "AMOUNT-INCR": "Amount increase",
+      "UNIT-INCR": "Unit increase",
+      "INCR-PER": "Increase per: ",
+      "OCC-BFR-INCREASE": "Number of occurences before increase",
+      "FIXED-AMOUNT": "Fixed amount",
+      "PERCENTAGE": "Percentage",
+
+      "HINTS": {
+        "AMOUNT-INCREASE-RATE": "Rate at which the value increases for each configured increase moment.",
+        "AMOUNT-INCREASE-VALUE": "Decimal value with which the value increases for each configured increase moment."
+      }
+
+    },
+    "VIEW-RECORD": {
+      "ACTIONS": {
+        "VIEW": "View",
+        "EDIT": "Edit",
+        "SHARE": "Share",
+        "CLONE": "Clone"
+      }
+    }
+  },
+  "BANKING": {
+    "HEADER": {
+      "BANKING": "Bank Accounts"
+    }
+  },
+  "CONTACT": {
+    "ADDRESS": "Address",
+    "MAIN-LANGUAGE": "Main Language",
+    "GENDER": "Gender",
+    "DOB": "Date of Birth",
+    "HEADER": {
+      "CONTACTS": "Contacts"
+    },
+    "TABLE": {
+      "NAME": "Name",
+      "PHONE": "Phone",
+      "EMAIL": "Email",
+      "COMPANY": "Company",
+      "TAGS": "Tags",
+      "ROLES": "Roles"
+    },
+    "ADDNEWCONTACT" : {
+      "ADD-NEW-CONTACT": "Add New Contact",
+      "OR": "or",
+      "FIRST-NAME": "First Name",
+      "LAST-NAME": "Last Name",
+      "EMAIL": "Email",
+      "DEF-FIRST-NAME": "Jack",
+      "DEF-LAST-NAME": "Sparrow",
+      "DEF-EMAIL": "jacksparrow@company.xyz",
+      "PHONE-NUMBER": "Phone",
+      "COMPANY": "Company",
+      "ROLE": "Role",
+      "DEF-NEW-TAGS": "New tags",
+      "CREATE-CONTACT": "Create Contact",
+      "CANCEL": "Cancel",
+      "OPTIONAL": "Optional",
+      "CREATE-ROLE": "Create Role",
+      "CREATE": "Create",
+      "ADD-NEW-ROLE": "Add New Role",
+      "OTHER": "Other",
+      "OTHERS": "Others",
+      "SEPARATE": "(Separate tags with space)",
+      "TAGS": "Tags",
+      "SAVE":"Save"
+    }
+  },
+  "COMPANY": {
+    "SLOGAN": "Company Slogan",
+    "WEBSITE": "Website",
+    "ACCOUNT-MANAGER": "Account Manager",
+    "HEADER": {
+      "COMPANIES": "Companies"
+    },
+    "NEW-COMPANY": "New Company",
+    "TABLE": {
+      "CLEAR-FILTERS": "Clear",
+      "NAME": "Name",
+      "ACCMANAGER": "Account Manager",
+      "HQ": "Headquarters",
+      "ACTIVE-OPPORTUNITIES": "Active Opportunities",
+      "TAGS": "Tags"
+    },
+    "ADD-NEW-COMPANY" : {
+      "COMPANY-VAT": "VAT",
+      "ADD-NEW-COMPANY": "Add New Company",
+      "OR": "or",
+      "COMPANY-NAME": "Name",
+      "COMPANY-NAME-PLACEHOLDER": "Company XYZ",
+      "ADDRESS": "Physical Address",
+      "ADDRESS-PLACEHOLDER": "Physical Address",
+      "COMPANY-CONTACT": "Company Contact",
+      "OPTIONAL": "Optional",
+      "NEW-CONTACT": "New Contact",
+      "CANCEL": "Cancel",
+      "CREATE-COMPANY": "Create Company"
+    }
+  },
+  "EXPENSES" : {
+    "HEADER": {
+      "EXPENSES": "Expenses"
+    }
+  },
+  "INVOICES" : {
+    "ADD-DISCOUNT": "Discount",
+    "HEADER" : {
+      "INVOICE" : "Invoice",
+      "INVOICES" : "Invoices",
+      "SAVE-PROGRESS": "Save Progress",
+      "COPY": "Copy",
+      "DELETE": "Delete"
+    },
+    "TABLE": {
+      "INV-NUMBER": "Invoice Number",
+      "AMOUNT": "Amount",
+      "DATE": "Date",
+      "DUE-DATE": "Due Date",
+      "STATUS": "Status",
+      "COMPANY": "Company",
+      "CONTACT": "Contact",
+      "ACTIONS": "Actions",
+      "CREATED-BY": "Created By"
+    },
+    "DETAIL": {
+      "TITLE": "Title",
+      "DATE": "Date",
+      "DUE-DATE": "Due Date",
+      "STATUS": "Status",
+      "COMPANY-DETAILS": "Company Details",
+      "COMPANY-NAME": "Company Name",
+      "ADDRESS": "Address",
+      "VAT": "VAT(%)",
+      "EMAIL": "Email",
+      "PHONE": "Phone",
+      "CUSTOMER-DETAILS": "Customer Details",
+      "CUSTOMER-NAME": "Customer Name",
+      "CUSTOMER-CONTACT": "Customer Contact",
+      "DESC": "Description",
+      "COST": "Price",
+      "QTY": "Quantity",
+      "TOTAL": "Total",
+      "ACTIONS": "Actions",
+      "ADD-ITEM": "Add Item",
+      "SUBTOTAL": "Subtotal",
+      "TAX": "Tax",
+      "VAT-TOTAL": "VAT Total",
+      "DELETE-ROW": "Delete item"
+    },
+    "SIDEBAR" : {
+      "SEND-INVOICE": "Send Invoice",
+      "PREVIEW": "Preview",
+      "DOWNLOAD": "Download",
+      "CURRENCY": "Currency",
+      "ADD-MESSAGE": "Add Message"
+    }
+  },
+  "OPPORTUNITIES": {
+    "HEADER" : {
+      "OPPORTUNITIES" : "Opportunities"
+    },
+    "TABLE" : {
+      "TITLE": "Title",
+      "ASSIGNED-TO": "Assigned To",
+      "COMPANY": "Company",
+      "CONTACT": "Contact",
+      "STATUS": "Status",
+      "AMOUNT": "Amount",
+      "CURRENCY": "Currency",
+      "TYPE":"Type",
+      "TAGS": "Tags",
+      "DEADLINE": "Deadline"
+    },
+    "ADD-NEW-OPPORTUNITY" : {
+      "ADD-NEW-OPPORTUNITY": "Add New Opportunity",
+      "TITLE": "New Company",
+      "DESCRIPTION": "Description"
+    }
+  },
+  "SINGLE-DETAIL" : {
+    "INFO" : {
+      "TITLE": "Title",
+      "DESCRIPTION": "Description",
+      "EMAIL": "Email",
+      "PHONE": "Phone",
+      "TAGS": "Tags",
+      "ADDRESS": "Address",
+      "LANGUAGE": "Language"
+    },
+    "NOTES": {
+      "NOTES": "Notes",
+      "LAST-CHANGE": "Last Change"
+    }
+  },
+  "ACTIONS": {
+    "MEETING": "Meeting",
+    "CALL": "Call",
+    "MAIL": "Mail",
+    "DOCUMENTS": "Documents",
+    "ACTIONS": "Activities",
+    "AMOUNT-OF-ACTIONS": "Amount of activities",
+    "SORT-BY": "Sort by",
+    "DATE-NEWEST": "Date (newest)",
+    "DATE-OLDEST": "Date (oldest)",
+    "ADD-NEW-ACTION" : {
+      "ADD-NEW-ACTION": "Add New Action",
+      "ACTION-TITLE": "Title",
+      "ACTION-PLACEHOLDER": "Meeting",
+      "DESCRIPTION": "Description",
+      "DESC-PLACEHOLDER": "Meeting with CEO",
+      "ASSIGNED-TO": "Assigned To",
+      "START-DATE": "Start Date",
+      "END-DATE": "End Date",
+      "ACTION-TYPE": "Action Type",
+      "RESPONSIBLE": "Responsible",
+      "CREATE-ACTION": "Create New",
+      "EDIT-ACTION": "Edit Activity",
+      "CANCEL": "Cancel",
+      "DELETE-ACTION": "Delete Activity"
+    }
+  }
+}

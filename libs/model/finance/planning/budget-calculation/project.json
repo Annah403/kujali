@@ -1,0 +1,28 @@
+{
+  "name": "@app/model/finance/planning/budget-calculation",
+  "$schema": "../../../../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/finance/model/planning/budget-calculation/src",
+  "projectType": "library",
+  "targets": {
+    "lint": {
+      "executor": "@nrwl/linter:eslint",
+      "outputs": ["{options.outputFile}"],
+      "options": {
+        "lintFilePatterns": [
+          "libs/finance/model/planning/budget-calculation/**/*.ts"
+        ]
+      }
+    },
+    "test": {
+      "executor": "@nrwl/jest:jest",
+      "outputs": [
+        "{workspaceRoot}/coverage/libs/finance/model/planning/budget-calculation"
+      ],
+      "options": {
+        "jestConfig": "libs/finance/model/planning/budget-calculation/jest.config.ts",
+        "passWithNoTests": true
+      }
+    }
+  },
+  "tags": []
+}

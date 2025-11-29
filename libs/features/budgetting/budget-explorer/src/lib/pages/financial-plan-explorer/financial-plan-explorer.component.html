@@ -1,0 +1,55 @@
+<app-page [loading]="loading">
+  <!-- [loadingText]="'Please hold as we load the budget..'"> -->
+
+  <div *ngIf="state$ | async as state; else loadingBudget" fxLayout="column" fxLayoutALign="start start"
+    class="container">
+    <div fxLayout="row" fxLayoutALign="space-between center" fxFlex>
+      <div fxLayout="row" fxLayoutALign="start center" fxLayoutGap="10px" fxFlex>
+        <p class="budget-name">{{ state.budget.name }}</p>
+        <!-- Role:  -->
+        <p class="budget-status">
+          ({{ translateStatus(state.budget.status) | transloco}})
+        </p>
+
+        <mat-form-field appearance="outline" class="year-selector">
+          <mat-label>Year</mat-label>
+          <mat-select name="year" [(ngModel)]="year" (ngModelChange)="setYear($event)" required>
+            <mat-option *ngFor="let year of years" [value]="year">
+              {{ year }}
+            </mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+
+      <div class="hierachy">
+        <app-budget-hierarchy-tree [state$]="state$" [budget$]="budget$" ></app-budget-hierarchy-tree>
+      </div>
+    </div>
+
+    <!-- chart -->
+    <app-year-focus (navigateYearPressed)="navigateYear($event)">
+
+      <app-financial-plan-burn-chart [state$]="state$">
+      </app-financial-plan-burn-chart>
+
+    </app-year-focus>
+
+    <div style="max-width: 100%;" fxLayout="column" fxLayoutAlign="start">
+
+      <!-- Budget Table Viz -->
+      <app-financial-plan-pl-tables [state$]="state$" 
+                                    [budgetId]="budgetId" 
+                                    [isInEditMode]="isInEditMode"
+                                    (navigateYearPressed)="navigateYear($event)">
+      </app-financial-plan-pl-tables>
+
+    </div>
+  </div>
+
+  <ng-template #loadingBudget>
+    <div class="spinner" fxLayout="row" fxLayoutALign="center center" fxLayoutGap="20px">
+      <p> {{"BUDGETS.CREATING-BUDGET" | transloco}} </p>
+      <mat-spinner diameter="35"></mat-spinner>
+    </div>
+  </ng-template>
+</app-page>

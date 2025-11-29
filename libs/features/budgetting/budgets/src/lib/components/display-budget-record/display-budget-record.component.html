@@ -1,0 +1,46 @@
+<div class="table-header" fxLayout="row" fxLayoutAlign="space-between center">
+  <span> {{ record.budget.name }}</span>
+
+  <button *ngIf="count === 0" class="share-btn" mat-mini-fab (click)="openShareBudgetDialog(record.budget)">
+    <i class="fas fa-share-alt"></i>
+  </button>
+</div>
+
+<div fxLayout="column" fxLayoutGap="20px">
+
+  <div class="record-parents">
+    <span>
+      {{'BUDGETS.DISPLAY-BUDGETS.INHERITS-FROM' | transloco }} <span>{{record.budget.overrideList && record.budget.overrideList.length > 0 ?
+        record.budget.overrideNameList.join(', ') :'-' }}</span>
+    </span>
+  </div>
+
+  <div class="budget-btn-container" fxLayout="row" fxLayoutALign="start center" fxLayoutGap="10px">
+    <button mat-stroked-button (click)="goToDetail(record.budget.id!, 'edit')" *ngIf="access('edit')">
+      {{ 'BUDGET.VIEW-RECORD.ACTIONS.EDIT' | transloco }}
+    </button>
+
+    <button mat-stroked-button (click)="openCloneBudgetDialog(record.budget)" *ngIf="access('clone')">
+      {{ 'BUDGET.VIEW-RECORD.ACTIONS.CLONE'| transloco }}
+    </button>
+
+    <button mat-raised-button color="primary" (click)="goToDetail(record.budget.id!, 'view')" *ngIf="access('view')">
+      {{'BUDGET.VIEW-RECORD.ACTIONS.VIEW' | transloco}}
+    </button>
+  </div>
+k
+  <!-- Will only be true on parent since does not get cascaded down below. -->
+  <div *ngIf="canPromote" class="budget-btn-container" style="float: right; text-align: right">
+    <button class="btn-promote" (click)="promote()">{{ 'BUDGET.VIEW-RECORD.PROMOTE' | transloco }}</button>
+  </div>
+</div>
+
+<div fxLayout="column" fxLayoutALign="start start" *ngIf="record.children.length > 0" class="children">
+
+  <p class="child-header"> {{ "BUDGETS.LINK-BUDGETS.LINKED-BUDGETS" | transloco}} </p>
+
+  <div fxLayout="column" fxLayoutALign="start start" class="child-bg" fxFlex>
+    <app-display-budget-record *ngFor="let child of record.children" [record]="child" [count]="count + 1">
+    </app-display-budget-record>
+  </div>
+</div>

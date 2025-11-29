@@ -1,0 +1,155 @@
+// convs-mgric Variables and Theming. For more info, please see:
+// http://convs-mgricframework.com/docs/theming/
+/** convs-mgric CSS Variables **/
+
+:root {
+
+  /** primary **/
+  --kujali-color-primary-yellow: #FFAB2D;
+  --kujali-color-primary-purple: #6418C3;
+  --kujali-color-primary-blue: #0047AB;
+  --kujali-color-primary-blue-contrast-4: rgba($color: #0047AB, $alpha: 0.4);
+  --kujali-color-primary-red: red;
+  --kujali-color-primary-red-header: #c41c00;
+  --kujali-color-primary-green-header: #4b830d;
+  --kujali-color-primary-green-luminous: #25EC5D;
+  --kujali-color-primary-white: #fff;
+  --kujali-color-primary-black: #000;
+  --kujali-color-text-black: #263446;
+  --kujali-color-text-white: #fff;
+  --kujali-color-nav-inactive: #C6CDD8;
+  --kujali-color-text-inactive-bolder: #88949E;
+  --kujali-color-primary-background: #F3F5F9;
+  --kujali-color-text-background: #D9EAFD;
+  --kujali-color-primary-shade: #0d8a4d;
+  --kujali-color-primary-tint: #27a769;
+  --background-checked: #ffa225;
+  --background-border: #DFE5F0;
+  /** secondary **/
+  --kujali-color-secondary: #ffa225;
+  --kujali-color-secondary-rgb: 255,162,37;
+  --kujali-color-secondary-contrast: #000000;
+  --kujali-color-secondary-contrast-rgb: 0,0,0;
+  --kujali-color-secondary-shade: #e08f21;
+  --kujali-color-secondary-tint: #ffab3b;
+
+  /** tertiary **/
+  --kujali-color-tertiary: #cbcbcb;
+  --kujali-color-tertiary-rgb: 203,203,203;
+  --kujali-color-tertiary-contrast: #000000;
+  --kujali-color-tertiary-contrast-rgb: 0,0,0;
+  --kujali-color-tertiary-shade: #b3b3b3;
+  --kujali-color-tertiary-tint: #d0d0d0;
+
+  /** success **/
+  --kujali-color-success: #2dd36f;
+  --kujali-color-success-rgb: 45, 211, 111;
+  --kujali-color-success-contrast: #ffffff;
+  --kujali-color-success-contrast-rgb: 255, 255, 255;
+  --kujali-color-success-shade: #28ba62;
+  --kujali-color-success-tint: #42d77d;
+
+  /** warning **/
+  --kujali-color-warning: #ffc409;
+  --kujali-color-warning-rgb: 255, 196, 9;
+  --kujali-color-warning-contrast: #000000;
+  --kujali-color-warning-contrast-rgb: 0, 0, 0;
+  --kujali-color-warning-shade: #e0ac08;
+  --kujali-color-warning-tint: #ffca22;
+
+  /** danger **/
+  --kujali-color-danger: #eb445a;
+  --kujali-color-danger-rgb: 235, 68, 90;
+  --kujali-color-danger-contrast: #ffffff;
+  --kujali-color-danger-contrast-rgb: 255, 255, 255;
+  --kujali-color-danger-shade: #cf3c4f;
+  --kujali-color-danger-tint: #ed576b;
+
+  /** dark **/
+  --kujali-color-dark: #222428;
+  --kujali-color-dark-rgb: 34, 36, 40;
+  --kujali-color-dark-contrast: #ffffff;
+  --kujali-color-dark-contrast-rgb: 255, 255, 255;
+  --kujali-color-dark-shade: #1e2023;
+  --kujali-color-dark-tint: #383a3e;
+
+  /** medium **/
+  --kujali-color-medium: #92949c;
+  --kujali-color-medium-rgb: 146, 148, 156;
+  --kujali-color-medium-contrast: #ffffff;
+  --kujali-color-medium-contrast-rgb: 255, 255, 255;
+  --kujali-color-medium-shade: #808289;
+  --kujali-color-medium-tint: #9d9fa6;
+
+  /** light **/
+  --kujali-color-light: #f4f5f8;
+  --kujali-color-light-rgb: 244, 245, 248;
+  --kujali-color-light-contrast: #000000;
+  --kujali-color-light-contrast-rgb: 0, 0, 0;
+  --kujali-color-light-shade: #d7d8da;
+  --kujali-color-light-tint: #f5f6f9;
+
+  /** pop **/
+  --kujali-color-pop: #f4f5f8;
+  --kujali-color-pop-rgb: 244, 245, 248;
+  --kujali-color-pop-contrast: #9d9d9d;
+  --kujali-color-pop-contrast-rgb: 157, 157, 157;
+  --kujali-color-pop-shade: #d7d8da;
+  --kujali-color-pop-tint: #f5f6f9;
+
+  /** Font family **/
+  --kujali-segoe-ui: 'segoe-ui';
+  --kujali-segoe-ui-light: 'segoe-ui-light';
+  --kujali-segoe-ui-bold: 'segoe-ui-bold';
+  --kujali-segoe-ui-semi-bold: 'segoe-ui-semi-bold';
+  --kujali-segoe-ui-bold-italic: 'segoe-ui-bold-italic';
+
+
+  .min-full-width {
+    min-width: 100%;
+  }
+
+  .max-full-width {
+    max-width: 100%;
+  }
+
+  .full-width {
+    width: 100%;
+  }
+
+  .min-full-height {
+    min-height: 100%;
+  }
+
+  .max-full-height {
+    max-height: 100%;
+  }
+
+  .full-height {
+    height: 100%;
+  }
+
+  /** modal **/
+  .close-modal-icon, .fa-circle-xmark{
+    color: var(--kujali-color-danger);
+    font-size: 1.2rem;
+    cursor: pointer;
+  }
+
+  .modal-fields-title {
+    font-family: var(--kujali-segoe-ui-semi-bold);
+    font-size: 0.8em;
+    padding: 5px 20px;
+    background-color: rgba($color: #0047AB, $alpha: 0.8);
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 20px;
+  }
+
+  .page-header {
+    font-family: var(--kujali-segoe-ui-bold);
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--kujali-color-primary-blue);
+  }  
+}

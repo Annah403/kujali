@@ -1,0 +1,15 @@
+.user-image {
+  width: 35px;
+  height: 35px;
+  object-fit: cover;
+  clip-path: circle();
+}
+
+.user-btn{
+  color: white;
+  background-color: var(--kujali-color-primary-blue);
+}
+
+button {
+  color: white!important;
+}

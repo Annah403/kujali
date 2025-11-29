@@ -1,0 +1,82 @@
+table {
+  width: 100%;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.25em 0.4em;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: baseline;
+  border-radius: 0.25rem;
+  color: #fff;
+
+  &.primary {
+    font-size: 75%;
+    background-color: var(--kujali-color-primary-blue);
+  }
+
+  &.secondary {
+    background-color: var(--kujali-color-success-shade);
+  }
+
+  &.active {
+    background-color: var(--kujali-color-success-shade);
+  }
+
+  &.draft {
+    background-color: #7d7d7d;
+  }
+}
+
+.badge:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.delete-btn {
+  background-color: red;
+}
+
+.secondary-action {
+  background-color: #EEE;
+  color: var(--kujali-color-primary-blue);
+}
+
+.secondary-action:hover {
+  background-color: white;
+  color: var(--kujali-color-primary-blue);
+}
+
+.mdc-data-table__header-cell {
+  color: var(--kujali-color-primary-blue) !important;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.mat-mdc-row {
+  border-bottom: 1px solid var(--kujali-color-primary-black);
+}
+
+.mat-mdc-row:hover .mat-mdc-cell {
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.mat-mdc-row:hover .secondary-action {
+  background-color: white;
+  color: var(--kujali-color-primary-blue);
+}
+
+:host .mat-mdc-fab, .mat-mdc-mini-fab {
+  box-shadow: none;
+}
+
+:host ::ng-deep .mat-elevation-z8 {
+  box-shadow: none;
+}
+
+:host ::ng-deep .mat-mdc-mini-fab .mat-button-wrapper {
+  padding: 0px !important;
+}
